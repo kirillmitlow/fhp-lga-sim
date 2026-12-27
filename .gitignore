@@ -1,0 +1,30 @@
+# Артефакты сборки
+/build/
+/fhp-lga-sim
+/fhp-lga-sim.exe
+/lga
+/lga.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.out
+*.elf
+
+# Вывод симуляций и временные файлы
+/output/
+result.txt
+grid.bin
+*.ppm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
